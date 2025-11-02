@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html langfont-size:1em; border:none; border-radius:8px; background:#c0c0c0; color:#fff; cursor:pointer;
+  transition:0.3s; box-shadow:0 0 15px #ff0077; } .hero button:hover { background:#ff4da6; box-shadow:0 0 25px #ff4da6;
+  transform:scale(1.05); } footer { text-align:center; padding:20px; background:#fff; animation: fadeIn 1.5s ease
+  forwards; animation-delay:2s; }="en">
+<px; head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopcoGaming- Home</title>
+  <link rel="icon" type="image/Topcoin" href="topcogaming.html">
+  <style>
+    <img src="" alt="">body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #rgb(121, 122, 12);
+      background: #0f0f1a;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: rgba(15, 15, 26, 0.85);
+      z-index: 1000;
+      animation: slideDown 1s ease forwards;
+    }
+
+    .logo img {
+      height: 50px;
+      border-radius: 50%;
+      animation: spinIn 1.2s ease;
+    }
+
+    nav a {
+      color: #961a1a;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      position: relative;
+      transition: 0.4s;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0%;
+      height: 2px;
+      background: #ff0077;
+      transition: 0.4s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    nav a:hover {
+      color: #ff4da6;
+      text-shadow: 0 0 10px #ff0077;
+    }
+
+    .hero {
+      height: 100vh;
+      background: url('ASARE ISAAC (1).png.') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      : relative;
+      position opacity: 0;
+      animation: fadeIn 1.5s ease forwards;
+      animation-delay: 0.5s transiton: background-color 1.5s, color: rgb(0, 0, 0)
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+      animation: alternate-reverse;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      animation: slideUp 1.2s ease forwards;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      color: #ff0077;
+      animation: pulse 2s infinite alternate;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+      opacity: 0;
+      animation: fadeIn 1.5s ease forwards;
+      animation-delay: 1s;
+    }
+
+    .hero button {
+      padding:15px 30
+
+      /* Keyframes */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes slideUp {
+        from {
+          transform: translateY(50px);
+          opacity: 0;
+        }
+
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      @keyframes slideDown {
+        from {
+          transform: translateY(-100%);
+        }
+
+        to {
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes spinIn {
+        from {
+          transform: rotate(-360deg) scale(0);
+        }
+
+        to {
+          transform: rotate(0) scale(1);
+        }
+      }
+
+      @keyframes pulse {
+        from {
+          text-shadow: 0 0 10px #ff0077;
+        }
+
+        to {
+          text-shadow: 0 0 25px #ff4da6;
+        }
+      }
+  </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo"><img src="png.image" alt="TopcoGaming Logo"></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Welcome to TopcoGaming</h1>
+        <p>Your ultimate destination for next-gen gaming experiences.</p>
+        <button onclick="window.location.href='games.html'">Explore Games</button>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2025 TopcoGaming. All rights reserved.
+    </footer>
+  </body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopcoGaming - Games</title>
+  <link rel="icon" type="image/png" href="png.image">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f1a;
+      color: #fff;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: rgba(0, 0, 248, 0.9);
+      z-index: 1000;
+      animation: slideDown 1s ease forwards;
+    }
+
+    .logo img {
+      height: 50px;
+      border-radius: 50%;
+      animation: spinIn 1s ease;
+    }
+
+    nav a {
+      color: #5a01018f;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    nav a:hover {
+      color: #ff0077;
+      text-shadow: 0 0 10px #ff0077;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0%;
+      height: 2px;
+      background: #ff0077;
+      transition: 0.4s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      padding: 120px 40px;
+      text-align: center;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    h1 {
+      color: #ff0077;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite alternate;
+    }
+
+    .game-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .game {
+      background: #27272e;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 0, 119, 0.3);
+      transition: 0.3s;
+    }
+
+    .game:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255, 0, 119, 0.6);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a1a2e;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-100%);
+      }
+
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes spinIn {
+      from {
+        transform: rotate(-360deg) scale(0);
+      }
+
+      to {
+        transform: rotate(0) scale(1);
+      }
+    }
+
+    @keyframes pulse {
+      from {
+        text-shadow: 0 0 10px #ff0077;
+      }
+
+      to {
+        text-shadow: 0 0 25px #ff4da6;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo"><img src="png.image" alt="TopcoGaming Logo"></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Our Games</h1>
+    <div class="game-list">
+      <div class="game">🎮 Game 1: Battle Royale Madness</div>
+      <div class="game">⚡ Game 2: Cyber Racing X</div>
+      <div class="game">🌌 Game 3: God of Wars</div>
+      <div class="game">🕹️ Game 4: efootball</div>
+      relative;position
+      opacity: 0;
+      animation: fadeIn 1.5s ease forwards;
+      animation-delay: 0.5s;
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 TopcoGaming. All rights reserved.
+  </footer>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopcoGaming - About</title>
+  <link rel="icon" type="image/png" href="png.image">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f1a;
+      color: #fff;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: rgba(15, 15, 26, 0.9);
+      z-index: 1000;
+      animation: slideDown 2s ease forwards;
+    }
+
+    .logo img height: 62px;
+    border-radius: 62%;
+    animation: 2s ease;
+    }
+
+    nav a {
+      color: #062f88ff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    nav a:hover {
+      color: #ff0077;
+      text-shadow: 0 0 10px #ff0077;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0%;
+      height: 2px;
+      background: #480169c4;
+      transition: 0.4s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      padding: 120px 40px;
+      text-align: center;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    h1 {
+      color: #ff0077;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite alternate;
+    }
+
+    p {
+      max-width: 700px;
+      margin: 20px auto;
+      line-height: 1.6;
+      font-size: 1.1em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a1a2e;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-100%);
+      }
+
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes spinIn {
+      from {
+        transform: rotate(-360deg) scale(0);
+      }
+
+      to {
+        transform: rotate(0) scale(1);
+      }
+    }
+
+    @keyframes pulse {
+      from {
+        text-shadow: 0 0 10px #ff0077;
+      }
+
+      to {
+        text-shadow: 0 0 25px #ff4da6;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo"><img src="png.image" alt="TopcoGaming Logo"></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About TopcoGaming</h1>
+    <p>
+      TopcoGaming is your hub for the most exciting and immersive gaming experiences.
+      We are passionate gamers dedicated to delivering top-notch games that combine
+      innovation, creativity, and endless fun.
+    </p>
+    <p>
+      From futuristic cyber-racing to epic galactic battles, our mission is to bring
+      thrilling adventures to players worldwide.
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2025 TopcoGaming. All rights reserved.
+  </footer>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopcoGaming - Contact</title>
+  <link rel="icon" type="image/png" href="png.image">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f1a;
+      color: #fff;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: rgba(15, 15, 26, 0.9);
+      z-index: 1000;
+      animation: slideDown 1s ease forwards;
+    }
+
+    .logo img {
+      height: 50px;
+      border-radius: 50%;
+      animation: spinIn 1s ease;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    nav a:hover {
+      color: #ff0077;
+      text-shadow: 0 0 10px #ff0077;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0%;
+      height: 2px;
+      background: #ff0077;
+      transition: 0.4s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      padding: 120px 40px;
+      text-align: center;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    h1 {
+      color: #ff0077;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite alternate;
+    }
+
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input,
+    textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      font-size: 1em;
+    }
+
+    button {
+      padding: 12px;
+      background: #ff0077;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #ff0077;
+    }
+
+    button:hover {
+      background: #ff4da6;
+      box-shadow: 0 0 25px #ff4da6;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a1a2e;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-100%);
+      }
+
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes spinIn {
+      from {
+        transform: rotate(-360deg) scale(0);
+      }
+
+      to {
+        transform: rotate(0) scale(1);
+      }
+    }
+
+    @keyframes pulse {
+      from {
+        text-shadow: 0 0 10px #ff0077;
+      }
+
+      to {
+        text-shadow: 0 0 25px #ff4da6;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo"><img src="png.image" alt="topcogaming_logo"></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer>
+    &copy; 2025 TopcoGaming. All rights reserved.
+  </footer>
+</body>
+
+</html>
